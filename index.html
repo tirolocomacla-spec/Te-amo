@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Flower, CSS + JS</title>
+  <link rel="stylesheet" href="https://public.codepenassets.com/css/reset-2.0.min.css">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body style="margin:0;background:#0a0a0a;color:#fff;">
+<div id="main-content">
+  <div class="container" id="start-btn-container">
+    <button id="start-btn" class="button"></button>
+  </div>
+  <button id="music-btn" style="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:0.8em 1.4em;font-size:0.95em;font-weight:600;letter-spacing:0.5px;background:linear-gradient(135deg, #FF1493, #FF69B4);color:#fff;border:none;border-radius:0.7em;cursor:pointer;z-index:100;box-shadow:0 4px 15px rgba(255,20,147,0.4);transition:all 0.3s ease;" onmouseover="this.style.boxShadow='0 6px 20px rgba(255,20,147,0.6)'; this.style.transform='translateX(-50%) scale(1.05)';" onmouseout="this.style.boxShadow='0 4px 15px rgba(255,20,147,0.4)'; this.style.transform='translateX(-50%) scale(1)';">♫ Reproducir música</button>
+  <audio id="bg-music" src="musica/The Marias - Cariño [Letra].mp3" preload="auto"></audio>
+  <canvas id="galaxy-canvas" style="display:none;opacity:0;will-change:opacity;position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:10;"></canvas>
+  <div class="wrapper" style="display:none;">
+      <div class="flower"></div>
+  </div>
+  <div class="flower-message" style="display:none;"></div>
+</div>
+<style>
+/* Eliminado keyframes spin: no se usa loader */
+</style>
+<!-- partial -->
+<script src="js/main.js" defer></script>
+
+</body>
+</html>
